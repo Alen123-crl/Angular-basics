@@ -1,0 +1,33 @@
+
+<div class="landing-page text-center text-white d-flex align-items-center" style="height: 100vh; background: linear-gradient(to right, #667eea, #764ba2);">
+  <div class="container">
+    <h1 class="display-4 mb-3">Welcome to MyApp</h1>
+    <p class="lead mb-4">
+ ANGULAR INTRODUCTION
+    </p>
+    <h3>{{dataBinding}}</h3>
+    <h2>{{version}}</h2>
+    <img [src]="imgUrl" width="100px">
+<!-- event binding html to ts -->
+ @if(isStatus){ <button (click)="btnclick()"
+  class="btn btn-lg btn-light text-primary me-2"
+  routerLink="/register">
+  Get Started
+</button>}
+@else {
+  <h1>Error</h1>
+}
+
+<!-- event binding using $event(html to ts) -->
+<input (change)="getDetails($event)" type="text" name="" id="">
+<!-- template reference variable html to ts -->
+<input type="text" #inputData (change)="getName(inputData)">
+
+@for (item of todo; track $index) {
+<h1>{{item.todo}}</h1>
+<h3>{{item.completed}}</h3>
+
+}
+    <a routerLink="/login" class="btn btn-lg btn-outline-light">Login</a>
+  </div>
+</div>

@@ -1,0 +1,9 @@
+.landing-page {
+  background-size: cover;
+  background-position: center;
+}
+
+.landing-page .btn {
+  padding: 10px 30px;
+  font-size: 1.2rem;
+}

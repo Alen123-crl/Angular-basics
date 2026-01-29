@@ -1,0 +1,25 @@
+<div class="row">
+  @for (item of users; track $index) {
+    <div class="col-md-4 mb-3">
+      <div class="card" style="width: 18rem;">
+        
+        <img [src]="item.image" class="card-img-top" alt="user image">
+
+        <div class="card-body">
+          <h5 class="card-title">
+            {{ item.firstName }} {{ item.lastName }}
+          </h5>
+
+          <p class="card-text">
+            Email: {{ item.email }} <br>
+            Age: {{ item.age }} <br>
+            Gender: {{ item.gender }}
+          </p>
+
+          <a href="#" class="btn btn-primary">View Profile</a>
+        </div>
+
+      </div>
+    </div>
+  }
+</div>
